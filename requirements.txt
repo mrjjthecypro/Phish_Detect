@@ -1,0 +1,9 @@
+scikit-learn
+python-whois
+dnspython
+tld
+joblib
+colorama
+numpy
+pandas
+requests
